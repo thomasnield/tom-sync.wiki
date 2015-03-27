@@ -7,9 +7,9 @@ So far there are only two core features... Lazy Initialization helpers and the B
 
 **Lazy Initialization**
 
-The Lazy Initialization wrappers greatly streamline the task of deferring the calculation of a value, and doing so in a threadsafe manner. 
+The Lazy Initialization wrappers greatly streamline the task of deferring the calculation of a value, and doing so in a threadsafe manner.
 
-`LazyProperty<BigDecimal> balance = LazyProperty.forSupplier(() -> calculateBalance(financeDate));`
+`LazyObject<BigDecimal> balance = LazyObject.forSupplier(() -> calculateBalance(financeDate));`
 
 When `balance` has the `get()` method first called, it will calculate and cache the value. After the value is cached, it avoids unnecessary synchronization to improve concurrency. 
 
