@@ -1,13 +1,13 @@
-Welcome to the tom-sync Java library. These are my concurrency tools I personally found a great need for, and I hope you find value in them too.
+Welcome to the tom-sync Java library. These are my concurrency tools I personally found a need for, and I hope you find value in them too.
 
-You will need Java 8 to use this library as it requires the functional interfaces and optionals. 
+You will need Java 8 to use this library as it requires the functional interfaces and Optionals. 
 
-So far there are only two core features... Lazy Initialization helpers and the BufferedLatch. 
+So far there are only two core features... Lazy Initialization wrappers and the BufferedLatch. 
 
 
 **Lazy Initialization**
 
-The Lazy Initialization wrappers greatly streamline the task of deferring the calculation of a value, and doing so in a threadsafe manner.
+The Lazy Initialization wrappers streamline the task of deferring the calculation of a value, and doing so in a threadsafe manner.
 
 `LazyObject<BigDecimal> balance = LazyObject.forSupplier(() -> calculateBalance(financeDate));`
 
@@ -17,4 +17,4 @@ When `balance` has the `get()` method first called, it will calculate and cache 
     return balance.get();
 }`
 
-
+There are also variants for the 
